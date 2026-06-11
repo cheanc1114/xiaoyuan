@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "username": "小明",
+    "password": "$2a$10$EixZaYbB.rK4fl8x2q7Meu6Q6D2V5fF5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q",
+    "studentId": "2021001001",
+    "phone": "13800138001",
+    "avatar": ""
+  },
+  {
+    "id": "2",
+    "username": "小红",
+    "password": "$2a$10$EixZaYbB.rK4fl8x2q7Meu6Q6D2V5fF5Q5Q5Q5Q5Q5Q5Q5Q5Q",
+    "studentId": "2021001002",
+    "phone": "13800138002",
+    "avatar": ""
+  },
+  {
+    "id": "a804a133-d126-4d0d-848e-268c0106c6a3",
+    "username": "cheanc",
+    "password": "$2a$10$Edtu394S9JkWUw9wAf8yTuXLZuLpmT6HwP1hCL9fV1xOAFOU11fBa",
+    "studentId": "111111",
+    "phone": "11111111111",
+    "avatar": ""
+  }
+]

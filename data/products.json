@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1",
+    "userId": "1",
+    "title": "iPhone 14 Pro 256GB",
+    "description": "95新，使用一年，电池健康度92%，无磕碰划痕，配件齐全",
+    "price": 5800,
+    "images": [
+      "https://m.360buyimg.com/mobilecms/s750x750_jfs/t1/40141/26/20789/19920/63db50abF061bdc72/7cd98de4b90c2309.jpg!q80.dpg"
+    ],
+    "category": "electronics",
+    "status": "available",
+    "createdAt": "2024-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "userId": "1",
+    "title": "高等数学（第七版）上下册",
+    "description": "同济大学高等数学教材，几乎全新，无笔记划线",
+    "price": 50,
+    "images": [
+      "https://neeko-copilot.bytedance.net/api/text_to_image?prompt=mathematics%20textbook%20chinese%20higher%20education%20book&image_size=square"
+    ],
+    "category": "books",
+    "status": "available",
+    "createdAt": "2024-01-14T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "userId": "2",
+    "title": "Nike Air Force 1 白色 42码",
+    "description": "穿过几次，鞋底干净，正品保证，盒子还在",
+    "price": 450,
+    "images": [
+      "https://neeko-copilot.bytedance.net/api/text_to_image?prompt=Nike%20Air%20Force%201%20white%20sneakers%20product%20photo&image_size=square"
+    ],
+    "category": "clothing",
+    "status": "available",
+    "createdAt": "2024-01-13T00:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "userId": "2",
+    "title": "小米台灯Pro",
+    "description": "护眼台灯，亮度可调节，使用半年，功能正常",
+    "price": 120,
+    "images": [
+      "https://neeko-copilot.bytedance.net/api/text_to_image?prompt=xiaomi%20desk%20lamp%20LED%20white%20modern%20design&image_size=square"
+    ],
+    "category": "daily",
+    "status": "available",
+    "createdAt": "2024-01-12T00:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "userId": "1",
+    "title": "羽毛球拍 尤尼克斯 NR-D11",
+    "description": "入门级羽毛球拍，送球和手胶，适合初学者",
+    "price": 180,
+    "images": [
+      "https://neeko-copilot.bytedance.net/api/text_to_image?prompt=badminton%20racket%20Yonex%20sport%20equipment&image_size=square"
+    ],
+    "category": "sports",
+    "status": "available",
+    "createdAt": "2024-01-11T00:00:00.000Z"
+  },
+  {
+    "id": "6",
+    "userId": "2",
+    "title": "MacBook Air M2 8GB+256GB",
+    "description": "2023款，成色99新，电池循环30次以内，带原装充电器",
+    "price": 7500,
+    "images": [
+      "https://neeko-copilot.bytedance.net/api/text_to_image?prompt=MacBook%20Air%20laptop%20silver%20apple%20product%20photo&image_size=square"
+    ],
+    "category": "electronics",
+    "status": "available",
+    "createdAt": "2024-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "9d9eb819-0dba-4dc5-9687-599106b78188",
+    "userId": "b41e01df-ee6a-4782-ace3-52842e906107",
+    "title": "1",
+    "description": "1",
+    "price": 1,
+    "images": [
+      "/uploads/53c5184b-9c1f-4dfe-9b18-b0bc9c638ef5-image_0.jpg"
+    ],
+    "category": "electronics",
+    "status": "available",
+    "createdAt": "2026-06-10T12:38:56.454Z"
+  }
+]
